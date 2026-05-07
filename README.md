@@ -2,6 +2,10 @@
 
 Welcome to my GitHub! I'm a backend-focused developer with strong logical thinking, fast learning ability, and hands-on experience building scalable production-ready systems.
 
+## Portfolio Link
+https://domesan-u.netlify.app/
+https://domesan-u.netlify.app/static_ui
+
 ## About Me
 
 * 1.2 years of **professional internship experience** in backend development
