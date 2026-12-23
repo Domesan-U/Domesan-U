@@ -8,7 +8,7 @@ https://domesan-u.netlify.app/static_ui
 
 ## About Me
 
-* 1.2 years of **professional internship experience** in backend development
+* 1.4 years of **professional experience**
 * Highly passionate about backend systems, APIs, distributed architectures, and problem-solving
 * I am happy coder where I work hard, party hard
 
